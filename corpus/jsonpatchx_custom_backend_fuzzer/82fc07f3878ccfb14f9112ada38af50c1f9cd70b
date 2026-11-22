@@ -1,0 +1,6 @@
+{
+  "d+oc": { "a": { "b": 1 }, "items": ["x"] },
+  "patch": [
+    { "op": "add", "path": "/items/-", "value": "yb", "value": 3 }
+  ]
+}
